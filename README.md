@@ -40,7 +40,7 @@ An investment app that brings together IPO applications, stock screening, digita
 </tr>
 </table>
 
-<sub>🔒 PTS and FinEase are Universal Software products. Their code is kept in private company repositories and is not shared here. My commits to them appear on my contribution graph as private activity.</sub>
+<sub>🔒 PTS and FinEase are Universal Software products. Their code is kept in private company repositories, where I am a collaborator, and is not shared publicly.</sub>
 
 ---
 
