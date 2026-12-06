@@ -1,27 +1,59 @@
-# Hi, I'm Kushagra Singhvi
+## Kushagra Singhvi
 
-**Business Analyst at Universal Software · M.Sc. (Hons.) Mathematics + B.E. (Hons.) Civil Engineering, BITS Pilani · Applying to MS in Business Analytics (Fall 2027)**
+Business Analyst at **Universal Software**, Ahmedabad.
+M.Sc. (Hons.) Mathematics + B.E. (Hons.) Civil Engineering (Dual Degree), BITS Pilani, 2021–2026.
 
-I use statistics, Python and SQL to turn messy operational and public data into decisions. My work sits between business and data: I gather requirements from founders and clients, build the data pipeline, and present the result as a dashboard or a recommendation.
+I work on business analysis, reporting and data analysis using Python, SQL and Excel. This profile brings together my work projects and my academic projects.
 
-- 💼 **Now:** Business Analyst at Universal Software, working on an automated Project Tracking System (milestone-linked invoicing and KPI dashboards) and **FinEase**, a retail investment app
-- 🎓 **Background:** Dual degree in Mathematics and Civil Engineering, focused on statistics, optimization and operations research
-- 📍 Ahmedabad, India · 📫 singhvikush09@gmail.com · [LinkedIn](https://linkedin.com/in/kushagrasinghvi)
+📫 singhvikush09@gmail.com · [LinkedIn](https://linkedin.com/in/kushagrasinghvi)
 
 ---
 
-### Featured work
+### Experience
 
-| Project | What I did | Tools |
+**Universal Software**, Business Analyst · Jun 2025 – present
+- Business analysis for the founder across operational projects
+- KPI dashboards and automated reporting tools in Python
+- Turning client requirements into technical specifications
+- Analysing customer and workflow data to find process gaps
+
+**Adani Power**, Financial Analyst Intern · Jul – Aug 2024
+- Financial statements and operational reports for senior management
+- Short-term forecasting models for revenue, costs and cash flows in Excel; variance and trend analysis
+
+**Hindustan Colas**, Operations Intern · Jun – Aug 2023
+- Production workflow evaluation, lab and quality-control data analysis, end-to-end process mapping
+
+---
+
+### Projects
+
+#### Work projects at Universal Software
+*The code for these projects belongs to Universal Software and is kept in private repositories. My commits to them show on my contribution graph as private activity.*
+
+**Automation-Powered Project Tracking System (PTS)** · Feb 2026 – present
+- Built an end-to-end automation platform for project tracking, planning and invoice management, replacing manual spreadsheets
+- Automated invoicing and billing linked to project milestones
+- Designed dashboards on delivery, billing and revenue metrics, and used them to find cost-saving and revenue opportunities
+
+**FinEase: Fintech Investment Platform** · Product & Business Analytics · Apr 2026 – present
+- A retail investment app that brings together IPO applications, stock screening, digital gold/silver and NPS
+- Analysed investor needs and market data (IPO subscriptions, screening metrics) to shape product features
+- Turned business requirements into feature specifications and user flows for the business, data and technology teams
+
+#### Academic projects (code and reports public)
+
+| Project | Summary | Repository |
 |---|---|---|
-| [**Delhi Air Quality: Structural Analysis**](https://github.com/Kushagra190903/delhi-aqi-structural-analysis) · *Undergraduate thesis* | Built a PostgreSQL pipeline for **1.72M hourly readings from 38 stations (2017–2023)** and ran nine statistical analyses, including Spearman rank stability and a Mann-Kendall trend test | Python, PostgreSQL, SQLAlchemy, pandas, SciPy |
-| [**Concrete Strength Prediction with a Physics-Informed Neural Network**](https://github.com/Kushagra190903/concrete-strength-physics-informed-ann) | Trained a neural network on 4,400+ lab samples with a custom loss that adds an empirical engineering equation; **test R² ≈ 0.97** | PyTorch, scikit-learn, SciPy |
-| [**NIFTY 50 Investment Analytics & ARIMA Forecasting**](https://github.com/Kushagra190903/nifty50-arima-forecasting) · *Team of 8* | Stationarity testing, ARIMA model selection and short-horizon forecasts of TCS stock, plus risk-tiered portfolio analysis | Python, statsmodels, pmdarima |
+| **Ambient Air Quality Modelling and Analytics** · Undergraduate thesis, Dept. of Civil Engineering · Dec 2025 – May 2026 | PostgreSQL pipeline for 1.72 million hourly air-quality records from 38 Delhi stations (2017–2023), with nine statistical analyses of trends, seasonality and variability. Includes the thesis presentation. | [ambient-air-quality-analytics](https://github.com/Kushagra190903/ambient-air-quality-analytics) |
+| **Stock Market Data Analysis & Forecasting** · Dept. of Mathematics · Aug – Dec 2024 · Team project | Time-series analysis of NIFTY 50 / TCS data, ARIMA forecasting and risk-tiered portfolio analysis. | [stock-market-analysis-forecasting](https://github.com/Kushagra190903/stock-market-analysis-forecasting) |
+| **AI in Civil Engineering: Predictive Modelling using ANN** · Dept. of Civil Engineering · Aug – Dec 2024 | Neural network (PyTorch) predicting concrete compressive strength from ultrasonic pulse velocity and other non-destructive test data. Includes a small Flask demo. | [concrete-strength-prediction-ann](https://github.com/Kushagra190903/concrete-strength-prediction-ann) |
 
-### Toolkit
-- **Analysis:** Python (pandas, NumPy, scikit-learn, statsmodels, PyTorch), SQL (PostgreSQL), R (basics), Advanced Excel
-- **Methods:** Regression, time-series forecasting (ARIMA), hypothesis testing, EDA, financial forecasting, variance analysis
-- **Workflow:** Jupyter, Git/GitHub, requirements gathering, KPI dashboard design
+---
+
+### Skills
+- **Programming & tools:** Python (Pandas, NumPy, Matplotlib, scikit-learn, statsmodels), SQL, Advanced Excel, R (basics), Jupyter, Git
+- **Analytics methods:** Regression, time-series forecasting (ARIMA), EDA, financial forecasting, variance analysis
 
 ### Certifications
-DataCamp Associate Data Scientist in Python · Google Data Analytics Professional Certificate · McKinsey Forward Program · BCG Data Science Job Simulation (Forage)
+DataCamp Associate Data Scientist in Python · Google Data Analytics Professional Certificate · McKinsey Forward Program · IIM Udaipur Summer Program in Management · BCG Data Science Job Simulation (Forage)
