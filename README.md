@@ -1,59 +1,63 @@
-## Kushagra Singhvi
+## Hi, I'm Kushagra Singhvi 👋
 
-Business Analyst at **Universal Software**, Ahmedabad.
-M.Sc. (Hons.) Mathematics + B.E. (Hons.) Civil Engineering (Dual Degree), BITS Pilani, 2021–2026.
+Business Analyst at **Universal Software**, Ahmedabad · M.Sc. (Hons.) Mathematics + B.E. (Hons.) Civil Engineering, **BITS Pilani**
 
-I work on business analysis, reporting and data analysis using Python, SQL and Excel. This profile brings together my work projects and my academic projects.
-
-📫 singhvikush09@gmail.com · [LinkedIn](https://linkedin.com/in/kushagrasinghvi)
+I work where business and data meet: I gather requirements, turn them into specifications, and build the analysis, automation and dashboards that support decisions. My main tools are Python, SQL and Excel.
 
 ---
 
-### Experience
+### 💼 Featured work at Universal Software
 
-**Universal Software**, Business Analyst · Jun 2025 – present
-- Business analysis for the founder across operational projects
-- KPI dashboards and automated reporting tools in Python
-- Turning client requirements into technical specifications
-- Analysing customer and workflow data to find process gaps
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Adani Power**, Financial Analyst Intern · Jul – Aug 2024
-- Financial statements and operational reports for senior management
-- Short-term forecasting models for revenue, costs and cash flows in Excel; variance and trend analysis
+#### 🗂️ Project Tracking System (PTS)
+*Automation platform · Feb 2026 – present*
 
-**Hindustan Colas**, Operations Intern · Jun – Aug 2023
-- Production workflow evaluation, lab and quality-control data analysis, end-to-end process mapping
+A platform that replaces manual spreadsheets for tracking projects, planning work and managing invoices.
 
----
+**My work**
+- Built the end-to-end automation for project tracking and planning
+- Linked invoicing and billing to project milestones, so bills go out on time and cash flow is easier to see
+- Designed dashboards on delivery, billing and revenue metrics
+- Used these insights to find ways to reduce costs and increase revenue
 
-### Projects
+</td>
+<td width="50%" valign="top">
 
-#### Work projects at Universal Software
-*The code for these projects belongs to Universal Software and is kept in private repositories. My commits to them show on my contribution graph as private activity.*
+#### 📈 FinEase
+*Retail investment platform · Product & business analytics · Apr 2026 – present*
 
-**Automation-Powered Project Tracking System (PTS)** · Feb 2026 – present
-- Built an end-to-end automation platform for project tracking, planning and invoice management, replacing manual spreadsheets
-- Automated invoicing and billing linked to project milestones
-- Designed dashboards on delivery, billing and revenue metrics, and used them to find cost-saving and revenue opportunities
+An investment app that brings together IPO applications, stock screening, digital gold/silver and NPS (National Pension System).
 
-**FinEase: Fintech Investment Platform** · Product & Business Analytics · Apr 2026 – present
-- A retail investment app that brings together IPO applications, stock screening, digital gold/silver and NPS
+**My work**
 - Analysed investor needs and market data (IPO subscriptions, screening metrics) to shape product features
-- Turned business requirements into feature specifications and user flows for the business, data and technology teams
+- Turned business requirements into feature specifications and user flows
+- Worked as the link between the business, data and technology teams
 
-#### Academic projects (code and reports public)
+</td>
+</tr>
+</table>
 
-| Project | Summary | Repository |
-|---|---|---|
-| **Ambient Air Quality Modelling and Analytics** · Undergraduate thesis, Dept. of Civil Engineering · Dec 2025 – May 2026 | PostgreSQL pipeline for 1.72 million hourly air-quality records from 38 Delhi stations (2017–2023), with nine statistical analyses of trends, seasonality and variability. Includes the thesis presentation. | [ambient-air-quality-analytics](https://github.com/Kushagra190903/ambient-air-quality-analytics) |
-| **Stock Market Data Analysis & Forecasting** · Dept. of Mathematics · Aug – Dec 2024 · Team project | Time-series analysis of NIFTY 50 / TCS data, ARIMA forecasting and risk-tiered portfolio analysis. | [stock-market-analysis-forecasting](https://github.com/Kushagra190903/stock-market-analysis-forecasting) |
-| **AI in Civil Engineering: Predictive Modelling using ANN** · Dept. of Civil Engineering · Aug – Dec 2024 | Neural network (PyTorch) predicting concrete compressive strength from ultrasonic pulse velocity and other non-destructive test data. Includes a small Flask demo. | [concrete-strength-prediction-ann](https://github.com/Kushagra190903/concrete-strength-prediction-ann) |
+<sub>🔒 PTS and FinEase are Universal Software products. Their code is kept in private company repositories and is not shared here. My commits to them appear on my contribution graph as private activity.</sub>
 
 ---
 
-### Skills
-- **Programming & tools:** Python (Pandas, NumPy, Matplotlib, scikit-learn, statsmodels), SQL, Advanced Excel, R (basics), Jupyter, Git
-- **Analytics methods:** Regression, time-series forecasting (ARIMA), EDA, financial forecasting, variance analysis
+### 📂 Academic projects
 
-### Certifications
-DataCamp Associate Data Scientist in Python · Google Data Analytics Professional Certificate · McKinsey Forward Program · IIM Udaipur Summer Program in Management · BCG Data Science Job Simulation (Forage)
+| Project | Summary | Highlights |
+|---|---|---|
+| **[Ambient Air Quality Modelling and Analytics](https://github.com/Kushagra190903/ambient-air-quality-analytics)**<br><sub>Undergraduate thesis · 2025–26</sub> | Trends, seasonality and variability in Delhi's air quality, using a PostgreSQL data pipeline and statistical analysis | 1.72M hourly records · 38 stations · 7 years · thesis presentation included |
+| **[Stock Market Data Analysis & Forecasting](https://github.com/Kushagra190903/stock-market-analysis-forecasting)**<br><sub>Team project · 2024</sub> | NIFTY 50 risk/return analysis, portfolio comparison and ARIMA forecasting of TCS stock | Stationarity testing · ARIMA model selection · 23-page report |
+| **[Concrete Strength Prediction using ANN](https://github.com/Kushagra190903/concrete-strength-prediction-ann)**<br><sub>Course project · 2024</sub> | A neural network that predicts concrete compressive strength from non-destructive test data | 4,419 samples · test R² ≈ 0.97 · Flask demo |
+
+---
+
+### 🛠️ Tools
+
+`Python` `pandas` `NumPy` `scikit-learn` `statsmodels` `PyTorch` `SQL` `PostgreSQL` `Excel` `R` `Jupyter` `Git`
+
+### 📫 Contact
+
+[LinkedIn](https://linkedin.com/in/kushagrasinghvi) · singhvikush09@gmail.com
