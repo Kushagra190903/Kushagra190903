@@ -44,13 +44,14 @@ An investment app that brings together IPO applications, stock screening, digita
 
 ---
 
-### 📂 Academic projects
+### 📂 Academic and personal projects
 
 | Project | Summary | Highlights |
 |---|---|---|
 | **[Ambient Air Quality Modelling and Analytics](https://github.com/Kushagra190903/ambient-air-quality-analytics)**<br><sub>Undergraduate thesis · 2025–26</sub> | Trends, seasonality and variability in Delhi's air quality, using a PostgreSQL data pipeline and statistical analysis | 1.72M hourly records · 38 stations · 7 years · thesis presentation included |
 | **[Stock Market Data Analysis & Forecasting](https://github.com/Kushagra190903/stock-market-analysis-forecasting)**<br><sub>Team project · 2024</sub> | NIFTY 50 risk/return analysis, portfolio comparison and ARIMA forecasting of TCS stock | Stationarity testing · ARIMA model selection · 23-page report |
 | **[Concrete Strength Prediction using ANN](https://github.com/Kushagra190903/concrete-strength-prediction-ann)**<br><sub>Course project · 2024</sub> | A neural network that predicts concrete compressive strength from non-destructive test data | 4,419 samples · test R² ≈ 0.97 · Flask demo |
+| **[E-commerce Sales Analysis](https://github.com/Kushagra190903/ecommerce-sales-analysis)**<br><sub>Personal project · 2026</sub> | Beginner-level exploratory analysis of a year of UK online retail transactions: revenue trends, countries, products and repeat customers | 541,909 transactions · pandas · 5 charts |
 
 ---
 
