@@ -19,9 +19,9 @@ I use statistics, Python and SQL to turn messy operational and public data into 
 | [**NIFTY 50 Investment Analytics & ARIMA Forecasting**](https://github.com/Kushagra190903/nifty50-arima-forecasting) · *Team of 8* | Stationarity testing, ARIMA model selection and short-horizon forecasts of TCS stock, plus risk-tiered portfolio analysis | Python, statsmodels, pmdarima |
 
 ### Toolkit
-**Analysis:** Python (pandas, NumPy, scikit-learn, statsmodels, PyTorch), SQL (PostgreSQL), R (basics), Advanced Excel
-**Methods:** Regression, time-series forecasting (ARIMA), hypothesis testing, EDA, financial forecasting, variance analysis
-**Workflow:** Jupyter, Git/GitHub, requirements gathering, KPI dashboard design
+- **Analysis:** Python (pandas, NumPy, scikit-learn, statsmodels, PyTorch), SQL (PostgreSQL), R (basics), Advanced Excel
+- **Methods:** Regression, time-series forecasting (ARIMA), hypothesis testing, EDA, financial forecasting, variance analysis
+- **Workflow:** Jupyter, Git/GitHub, requirements gathering, KPI dashboard design
 
 ### Certifications
 DataCamp Associate Data Scientist in Python · Google Data Analytics Professional Certificate · McKinsey Forward Program · BCG Data Science Job Simulation (Forage)
