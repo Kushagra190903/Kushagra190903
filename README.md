@@ -2,7 +2,7 @@
 
 Business Analyst at **Universal Software**, Ahmedabad · M.Sc. (Hons.) Mathematics + B.E. (Hons.) Civil Engineering, **BITS Pilani**
 
-I work where business and data meet: I gather requirements, turn them into specifications, and build the analysis, automation and dashboards that support decisions. My main tools are Python, SQL and Excel.
+
 
 ---
 
